@@ -1,4 +1,4 @@
-# Modulith Demo
+# Modulith Example
 
 A Spring Boot application demonstrating the Spring Modulith architecture pattern, which helps in building well-structured, maintainable, and testable modular monoliths.
 
